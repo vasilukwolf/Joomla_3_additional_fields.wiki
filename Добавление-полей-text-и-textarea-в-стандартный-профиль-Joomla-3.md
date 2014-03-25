@@ -16,4 +16,36 @@ Joomla 3 для простых текстовых полей,которые им
 
 Создав нужное количество полей в вашей таблице вы должны открыть соотвестствуюций файл.В нашем случае это будет /data/components/com_users/models/forms
 
+Находим там файл, например profile.xml
 
+И создаем добавляем поля.
+
+`	<field name="aboutuser" type="textarea"
+			description="COM_USERS_REGISTER_ABOUTME_DESC"
+			filter="string"
+			label="COM_USERS_REGISTER_ABOUTME_LABEL"
+			required="false"
+			size="30"
+		/>`
+1. name="polevvoda" - поле,которое соотвествует полю в базе.
+2. description="COM_USERS_REGISTER_ABOUTME_DESC" - описание вашего поля
+3. filter="string" - полтзовательская фильрация
+4. required="false" - обязательное или не обязательное поле
+5. size="30" - размеры
+
+Аналогично для type="text"
+`	<field name="aboutuser" type="text"
+			description="COM_USERS_REGISTER_ABOUTME_DESC"
+			filter="string"
+			label="COM_USERS_REGISTER_ABOUTME_LABEL"
+			required="false"
+			size="30"
+		/>`
+Добаление полей возможно везде и находятся они в аналогиных папках.
+
+Источники
+[JOOMLA DOCS Standart  Field Type](http://docs.joomla.org/Standard_form_field_types)
+[JOOMLA MAGIC](http://wedal.ru/uroki-joomla/joomla-magic-additional-fields-without-core-hack.html)
+[Типы внутренних](http://wemarus.ru/joomla/210-tipy-xml-parametrov-joomla-i-primer-ix-ispolzovaniya.html)
+[Joomla 1.5 добавление поля](http://wemarus.ru/joomla/138-dobavit-pole-v-formu-registraczii-joomla.html)
+[Дополнительные поля в форме регистрации Joomla 3](http://www.joomla-show.ru/item/50-dopolnitelnyie-polya-v-forme-registratsii-joomla)
