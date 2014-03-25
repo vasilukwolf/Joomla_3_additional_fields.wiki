@@ -49,7 +49,8 @@ Joomla 3 для простых текстовых полей,которые им
 		/>`
 Добаление полей возможно везде и находятся они в аналогиных папках.
 
-Источники
+Источники:
+
 1. [JOOMLA DOCS Standart  Field Type](http://docs.joomla.org/Standard_form_field_types)
 
 2. [JOOMLA MAGIC](http://wedal.ru/uroki-joomla/joomla-magic-additional-fields-without-core-hack.html)
