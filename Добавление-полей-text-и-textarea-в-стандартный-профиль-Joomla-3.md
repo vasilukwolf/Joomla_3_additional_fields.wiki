@@ -27,6 +27,8 @@ Joomla 3 для простых текстовых полей,которые им
 			required="false"
 			size="30"
 		/>`
+
+
 1. name="polevvoda" - поле,которое соотвествует полю в базе.
 
 2. description="COM_USERS_REGISTER_ABOUTME_DESC" - описание вашего поля
@@ -49,7 +51,11 @@ Joomla 3 для простых текстовых полей,которые им
 
 Источники
 1. [JOOMLA DOCS Standart  Field Type](http://docs.joomla.org/Standard_form_field_types)
+
 2. [JOOMLA MAGIC](http://wedal.ru/uroki-joomla/joomla-magic-additional-fields-without-core-hack.html)
+
 3. [Типы внутренних](http://wemarus.ru/joomla/210-tipy-xml-parametrov-joomla-i-primer-ix-ispolzovaniya.html)
+
 4. [Joomla 1.5 добавление поля](http://wemarus.ru/joomla/138-dobavit-pole-v-formu-registraczii-joomla.html)
+
 5. [Дополнительные поля в форме регистрации Joomla 3](http://www.joomla-show.ru/item/50-dopolnitelnyie-polya-v-forme-registratsii-joomla)
