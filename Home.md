@@ -1,0 +1,1 @@
+Welcome to the Joomla_3_additional_fields wiki!
