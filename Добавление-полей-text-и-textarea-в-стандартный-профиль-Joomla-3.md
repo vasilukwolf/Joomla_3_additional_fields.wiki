@@ -5,8 +5,9 @@
 Joomla 3 для простых текстовых полей,которые имеют тип "text" и "textarea" можно модифицивать без дополнительного прорамирования на php.
 Перед тем, как вы добавите поле в профиль вы должны создать sql запрос к таблеце prefix_users.
 `ALTER TABLE  `prefix_users` ADD  `polevvoda` VARCHAR( 255 ) NOT NULL`
-В качестве альтернативы можете создать в phpmyadmin.
-![make fields](https://plus.google.com/u/0/photos/100127101311956054360/albums/5994864940717083921/5994864943134472770)
+В качестве альтернативы можете создать в phpmyadmin.Для начала выбираем сколько и куда добавлять полей.
+![make fields](https://lh3.googleusercontent.com/-dL5SIGl9mzY/UzIJ51P4-kI/AAAAAAAAAJE/v6-2OKEPGeM/w868-h202-no/3-26-2014+2-55-19+AM.jpg)
+Затем выбираем их типы.
 ![SQL](https://lh6.googleusercontent.com/-cIk39uRqQXM/UzIKWXq_3NI/AAAAAAAAAJk/kW23gfCOVU4/w346-h442/3-26-2014+2-59-03+AM.jpg)
 
 Создав нужное количество полей в вашей таблице вы должны открыть соотвестствуюций файл.В нашем случае это будет /data/components/com_users/models/forms
