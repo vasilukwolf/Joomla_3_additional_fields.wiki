@@ -12,6 +12,9 @@
 `}`
 
 Где > type1,type2 - имена checkbox в XML
+Так же это необходимо [добавить в контроеллеры](https://github.com/vasilukwolf/Joomla_3_additional_fields/blob/vasilukwolf/components/com_users/controllers/profile.php).
+Функции сохранения везде разные, однако в Joomla они работаю с переменной data.
+
 
 
 
