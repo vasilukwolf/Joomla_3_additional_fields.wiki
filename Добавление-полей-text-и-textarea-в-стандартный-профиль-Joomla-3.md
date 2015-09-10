@@ -62,3 +62,8 @@ Joomla 3 для простых текстовых полей, которые и�
 4. [Joomla 1.5 добавление поля](http://wemarus.ru/joomla/138-dobavit-pole-v-formu-registraczii-joomla.html)
 
 5. [Дополнительные поля в форме регистрации Joomla 3](http://www.joomla-show.ru/item/50-dopolnitelnyie-polya-v-forme-registratsii-joomla)
+
+#Другие интересные публикации
+
+[Кейс: Как сделать микронишевый MFA сайт под AdSense и получать пассивный доход $174 в месяц](https://wob.su/blog/kejs-kak-sdelat-mikronishevyj-sajt-bez-zatrat-i-poluchat-passivnyj-dohod-174-v-mesyats/)
+
